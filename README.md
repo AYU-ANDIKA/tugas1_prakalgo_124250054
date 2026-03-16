@@ -1,4 +1,4 @@
-#Sistem Manajemen Toko "Cocoa Heaven" - Tugas 1
+Sistem Manajemen Toko "Cocoa Heaven" - Tugas 1
 Program ini adalah sistem manajemen sederhana berbasis C++ console untuk mengelola data karyawan dan barang. Project ini dibuat untuk memenuhi Tugas 1 Praktikum Algoritma dan Struktur Data.
 
 Fitur Utama
